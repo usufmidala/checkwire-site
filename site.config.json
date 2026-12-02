@@ -1,0 +1,22 @@
+{
+  "name": "Checkwire",
+  "url": "https://checkwire.news",
+  "tagline": "News, checked.",
+  "description": "Checkwire is a verification-first news brand. We show you what is confirmed, what is not, and the sources behind every story, with a focus on Nigeria and the UK.",
+  "language": "en-GB",
+  "contactEmail": "hello@checkwire.news",
+  "correctionsEmail": "corrections@checkwire.news",
+  "social": {
+    "x": "",
+    "instagram": "",
+    "tiktok": "",
+    "facebook": "",
+    "whatsapp": ""
+  },
+  "sections": [
+    { "slug": "nigeria", "name": "Nigeria", "blurb": "Politics, economy, security and everyday life in Nigeria." },
+    { "slug": "uk", "name": "UK", "blurb": "UK policy and news that matters to Nigerians and Africans in Britain: visas, work, cost of living, community." },
+    { "slug": "world", "name": "World", "blurb": "Major global stories, explained plainly." },
+    { "slug": "fact-checks", "name": "Fact Checks", "blurb": "Viral claims, forwarded messages and videos, checked against the evidence." }
+  ]
+}
